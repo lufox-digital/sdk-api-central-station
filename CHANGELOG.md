@@ -1,3 +1,27 @@
+# 2.0.8
+
+## MISC
+
+- 72c1661 docs: state the PHP versions the package supports
+- 568e4e7 fix: restore the PHP range that the last release declares
+- b226da3 fix: declare element types on SDK collections
+- 7f51d2f chore: align remaining Lufox references
+- 7bd7d0f chore: complete the Lufox rebrand
+- f5bd0cc fix(rector): replace the removed SetList::EARLY_RETURN constant
+- 9d96121 chore: switch references to the lufox-digital organisation
+- f0a54a1 Update dependency php to <8.7.0 (#44)
+- a84655c chore(renovate): extend the netresearch org preset
+- 12025fe fix(ci): audit with a PHP version that satisfies composer.json
+- 5c016ae ci: enrol in the netresearch/.github php-module template
+- ec8f676 chore(dependabot): remove the Dependabot configuration
+- 57d4764 style: apply the Rector changes that accumulated while CI was red
+- 0ac9ea4 fix(rector): drop the STRICT_BOOLEANS set, removed in Rector 2.6
+- aa4823b ci: migrate to the org php-ci shared reusable
+
+## Contributors
+
+- Sebastian Mendel
+
 # 2.0.7
 
 ## MISC

@@ -12,7 +12,7 @@
         }
     ],
     "support": {
-        "issues": "https://git.netresearch.de/futuresax/lib/sdk-api-central-station"
+        "issues": "https://github.com/lufox-digital/sdk-api-central-station/issues"
     },
     "config": {
         "bin-dir": ".build/bin",
