@@ -19,6 +19,8 @@ use Rector\DeadCode\Rector\Property\RemoveUselessVarTagRector;
 use Rector\Php80\Rector\Class_\ClassPropertyAssignToConstructorPromotionRector;
 use Rector\Set\ValueObject\LevelSetList;
 use Rector\Set\ValueObject\SetList;
+use Rector\TypeDeclaration\Rector\ClassLike\OwnClassNameToSelfRector;
+use Rector\TypeDeclaration\Rector\ClassLike\OwnClassTypeToSelfRector;
 
 return static function (RectorConfig $rectorConfig): void {
     $rectorConfig->paths([
@@ -50,6 +52,10 @@ return static function (RectorConfig $rectorConfig): void {
     $rectorConfig->skip([
         CatchExceptionNameMatchingTypeRector::class,
         ClassPropertyAssignToConstructorPromotionRector::class,
+        // Signatures name the class, like the docblocks above them do. "self"
+        // is the same type, so the change would only touch most files.
+        OwnClassNameToSelfRector::class,
+        OwnClassTypeToSelfRector::class,
         // Keep @return tags that carry generics/narrower types the native
         // return type cannot express (e.g. self<TKey, TValue>, static); PHPStan
         // relies on them. Rector 2.5.6+ would otherwise strip them.
