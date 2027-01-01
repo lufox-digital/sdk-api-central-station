@@ -2,5 +2,22 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>lufox-digital/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "symfony/property-info 6, the newest version for PHP 8.1, refuses reflection-docblock 6 at run time. Lift this when PHP 8.1 is dropped.",
+      "matchPackageNames": ["phpdocumentor/reflection-docblock"],
+      "allowedVersions": "<6"
+    },
+    {
+      "description": "jsonmapper 3 requires PHP 8.3. Lift this when PHP 8.1 and 8.2 are dropped.",
+      "matchPackageNames": ["magicsunday/jsonmapper"],
+      "allowedVersions": "<3"
+    },
+    {
+      "description": "http-client 8 requires PHP 8.4, which the php constraint of this package excludes. Lift this when PHP 8.4 is allowed.",
+      "matchPackageNames": ["symfony/http-client"],
+      "allowedVersions": "<8"
+    }
   ]
 }
